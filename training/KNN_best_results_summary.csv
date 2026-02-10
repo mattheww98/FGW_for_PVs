@@ -1,0 +1,7 @@
+Feature_vector,Method,Distance_metric,Best_alpha,Best_RMSE
+skip,adjacency,euclidean,0.25,4.154397354041475
+oliy,adjacency,cityblock,0.7,4.197337155368879
+magp,adjacency,cityblock,0.1,4.216749333033803
+crys,norm_atomic_distance,cosine,0.3,4.2401110024610364
+rand,adjacency,cosine,0.25,4.349287631784519
+onehot,adjacency,cityblock,0.35,4.384678061479031

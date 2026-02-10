@@ -1,0 +1,7 @@
+Feature_vector,Method,Distance_metric,Best_alpha,Best_BCE
+crys,harmonic_distance,euclidean,0.05,0.6141204957363182
+rand,harmonic_distance,cityblock,0.3,0.6153256529425373
+onehot,norm_atomic_distance,cosine,0.7,0.6191355911966179
+skip,harmonic_distance,cityblock,0.3,0.6194912785201142
+oliy,harmonic_distance,euclidean,0.1,0.6210860051207416
+magp,norm_atomic_distance,euclidean,0.9,0.6232838862742932
